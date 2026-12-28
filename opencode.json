@@ -15,12 +15,12 @@
           "tools": true,
           "modalities": {
             "input": ["text", "image"],
-            "output": ["text"]
+            "output": ["text", "image"]
           },
           "limit": {
             "context": 32768,
             "output": 8192
-          }
+          } 
         }
       }
     }
